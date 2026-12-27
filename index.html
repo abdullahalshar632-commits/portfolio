@@ -11,10 +11,10 @@
 <!-- Pausely portfolio for Abdullah Alshaer. One file, paste into a WordPress Custom HTML block. -->
 <div class="pf-root" data-theme="light">
 <style>
-  .pf-root{--bg:#fbfaf7;--surface:#f3f0e9;--text:#101a26;--muted:#5b6672;--line:#e3ddd1;--accent:#143a5f;--accent-ink:#ffffff;--on-accent:#ffffff;--gold:#b58b3b;--shadow:0 1px 2px rgba(16,26,38,.05),0 14px 34px rgba(16,26,38,.08);--r:22px;--gap:96px;--max:1080px;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+  .pf-root{--bg:#fbfaf7;--surface:#f3f0e9;--text:#101a26;--muted:#5b6672;--line:#e3ddd1;--accent:#143a5f;--accent-ink:#ffffff;--on-accent:#ffffff;--gold:#b58b3b;--shadow:0 1px 2px rgba(16,26,38,.05),0 14px 34px rgba(16,26,38,.08);--r:20px;--gap:92px;--max:1120px;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
   .pf-root[data-theme=dark]{--bg:#0b1118;--surface:#121c27;--text:#eef2f6;--muted:#9aa8b6;--line:#22303e;--accent:#d6b36a;--gold:#d6b36a;--on-accent:#0b1118;--shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px rgba(0,0,0,.35)}
   .pf-root,.pf-root *,.pf-root *::before,.pf-root *::after{box-sizing:border-box}
-  .pf-root{background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .pf-root{background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
   .pf-root h1,.pf-root h2,.pf-root h3,.pf-root p,.pf-root ul,.pf-root figure{margin:0;padding:0}
   .pf-root ul{list-style:none}
   .pf-root img{display:block;max-width:100%;height:auto}
@@ -26,57 +26,57 @@
   .pf-root section + section{border-top:1px solid var(--line)}
   .pf-eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;display:inline-flex;align-items:center;gap:10px}
   .pf-eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);flex:none}
-  .pf-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.025em;font-weight:700;margin-top:14px;text-wrap:balance;max-width:22ch}
-  .pf-lead{color:var(--muted);margin-top:14px;max-width:680px;font-size:18px}
+  .pf-h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-.025em;font-weight:700;margin-top:14px;text-wrap:balance;max-width:22ch}
+  .pf-lead{color:var(--muted);margin-top:16px;max-width:640px;font-size:18px;line-height:1.7}
 
   /* nav */
   .pf-nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
-  .pf-nav .pf-wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .pf-nav .pf-wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
   .pf-brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em}
   .pf-mark{width:28px;height:28px;border-radius:9px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-size:13px;font-weight:800}
-  .pf-links{display:flex;align-items:center;gap:26px;font-size:15px;color:var(--muted)}
+  .pf-links{display:flex;align-items:center;gap:28px;font-size:15px;color:var(--muted);font-weight:500}
   .pf-links a:hover{color:var(--text)}
   .pf-toggle{border:1px solid var(--line);background:var(--surface);color:var(--text);width:38px;height:38px;border-radius:12px;display:grid;place-items:center;cursor:pointer;font-size:15px;line-height:1}
   .pf-toggle:hover{border-color:var(--accent)}
 
   /* hero */
-  .pf-hero{padding-block:clamp(48px,7vw,88px) var(--gap)}
+  .pf-hero{padding-block:clamp(56px,7vw,96px) var(--gap);background:radial-gradient(1100px 520px at 85% -10%,color-mix(in srgb,var(--accent) 9%,transparent),transparent 70%)}
   .pf-hero .pf-wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
-  .pf-hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.05;letter-spacing:-.035em;font-weight:700;margin-top:16px;text-wrap:balance}
-  .pf-hero p.pf-sub{margin-top:22px;color:var(--muted);font-size:18px;max-width:540px}
+  .pf-hero h1{font-size:clamp(38px,5vw,64px);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin-top:16px;text-wrap:balance}
+  .pf-hero p.pf-sub{margin-top:22px;color:var(--muted);font-size:18.5px;max-width:560px;line-height:1.7}
   .pf-status{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--surface);padding:6px 13px;border-radius:999px;margin-top:22px}
   .pf-status i{width:7px;height:7px;border-radius:50%;background:#12a06a;box-shadow:0 0 0 3px rgba(18,160,106,.18);flex:none}
   .pf-cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
-  .pf-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .18s ease,opacity .18s ease}
+  .pf-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .18s ease,opacity .18s ease,box-shadow .18s ease}
   .pf-btn:hover{transform:translateY(-1px)}
-  .pf-btn.primary{background:var(--accent);color:var(--on-accent)}
-  .pf-btn.ghost{border-color:var(--line);background:var(--surface)}
+  .pf-btn.primary{background:var(--accent);color:var(--on-accent);box-shadow:0 8px 22px color-mix(in srgb,var(--accent) 28%,transparent)}
+  .pf-btn.ghost{border-color:var(--line);background:transparent}
   .pf-portrait{position:relative;justify-self:end}
-  .pf-portrait img{width:100%;max-width:320px;border-radius:26px;box-shadow:var(--shadow)}
-  .pf-portrait::after{content:"";position:absolute;inset:auto -14px -14px auto;width:96px;height:96px;border-radius:26px;background:var(--accent);opacity:.12;z-index:-1}
+  .pf-portrait img{width:100%;max-width:330px;border-radius:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .pf-portrait::after{content:"";position:absolute;inset:auto -16px -16px auto;width:108px;height:108px;border-radius:24px;background:var(--gold);opacity:.22;z-index:-1}
 
-  .pf-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:56px}
-  .pf-stats div{background:var(--bg);padding:22px 24px}
-  .pf-stats b{display:block;font-size:27px;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}
+  .pf-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:56px;max-width:560px}
+  .pf-stats div{background:var(--bg);padding:24px 26px}
+  .pf-stats b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1.15;font-variant-numeric:tabular-nums}
   .pf-stats span{font-size:13px;color:var(--muted);letter-spacing:.01em}
 
   /* cards */
   .pf-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
-  .pf-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+  .pf-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .pf-card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 38%,var(--line));box-shadow:var(--shadow)}
-  .pf-card h3{font-size:19px;letter-spacing:-.01em;font-weight:700;margin-bottom:10px}
-  .pf-card p{color:var(--muted);font-size:16px}
+  .pf-card h3{font-size:19px;letter-spacing:-.015em;font-weight:700;margin-bottom:10px;line-height:1.3}
+  .pf-card p{color:var(--muted);font-size:15.5px;line-height:1.65}
   .pf-ico{width:38px;height:38px;border-radius:12px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);display:grid;place-items:center;font-weight:700;margin-bottom:18px;font-size:15px}
 
   /* work */
-  .pf-featured{display:grid;grid-template-columns:1.05fr .95fr;gap:0;margin-top:44px;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--surface)}
-  .pf-featured .pf-body{padding:36px}
+  .pf-featured{display:grid;grid-template-columns:1.05fr .95fr;gap:0;margin-top:44px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
+  .pf-featured .pf-body{padding:40px}
   .pf-featured .pf-shot{background:#080b09;display:flex;align-items:center;justify-content:center;padding:28px}
   .pf-phone img{width:100%;display:block}
   .pf-phone{border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);max-width:230px;border:1px solid rgba(255,255,255,.08)}
-  .pf-tag{display:inline-block;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--bg);margin:0 6px 6px 0}
+  .pf-tag{display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--bg);margin:0 6px 6px 0}
   .pf-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
-  .pf-facts b{display:block;font-size:22px;letter-spacing:-.02em}
+  .pf-facts b{display:block;font-size:19px;letter-spacing:-.02em;line-height:1.3}
   .pf-facts span{font-size:13px;color:var(--muted)}
   .pf-card h3 a:hover{color:var(--accent)}
   .pf-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
@@ -89,21 +89,21 @@
   .pf-cert{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .pf-cert:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 38%,var(--line));box-shadow:var(--shadow)}
   .pf-cert img{aspect-ratio:4/3;object-fit:cover;object-position:top center;width:100%;border-bottom:1px solid var(--line)}
-  .pf-cert .pf-cbody{padding:18px 20px 22px}
+  .pf-cert .pf-cbody{padding:20px 22px 24px}
   .pf-cert h3{font-size:15px;font-weight:700;line-height:1.35}
   .pf-cert p{font-size:13px;color:var(--muted);margin-top:6px}
 
   /* build + tools */
   .pf-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
-  .pf-step{border-top:2px solid var(--accent);padding-top:16px}
-  .pf-step b{display:block;font-size:15px;margin-bottom:6px}
-  .pf-step p{font-size:14px;color:var(--muted)}
+  .pf-step{border-top:2px solid var(--accent);padding-top:18px}
+  .pf-step b{display:block;font-size:15.5px;margin-bottom:8px}
+  .pf-step p{font-size:14.5px;color:var(--muted);line-height:1.65}
   .pf-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
-  .pf-pill{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
+  .pf-pill{font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);transition:border-color .18s ease}
 
   /* background */
   .pf-bg-strip{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-  .pf-panel{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:var(--surface)}
+  .pf-panel{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:var(--surface)}
   .pf-panel h3{font-size:17px;margin-bottom:10px}
   .pf-panel li{font-size:15px;color:var(--muted);padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:baseline}
   .pf-panel li b{font-weight:600;color:var(--text)}
@@ -163,9 +163,9 @@
   <div class="pf-wrap">
     <div>
       <p class="pf-eyebrow">Computer science student · Android developer</p>
-      <h1>I build calm software that respects your time.</h1>
+      <h1>Abdullah Alshaer</h1>
       <p class="pf-sub">Computer science student at Innovation University. I design and ship Android apps in Kotlin and Jetpack Compose, and small AI tools that run on your own machine.</p>
-      <p class="pf-status"><i></i>Open to internships · Cairo, Egypt</p>
+      <p class="pf-status"><i></i>Open to internships · Zagazig, Egypt</p>
       <div class="pf-cta">
         <a class="pf-btn primary" href="#work">See the work</a>
         <a class="pf-btn ghost" href="#contact">Get in touch</a>
@@ -178,8 +178,6 @@
   <div class="pf-wrap">
     <div class="pf-stats pf-reveal">
       <div><b>4</b><span>Projects shipped</span></div>
-      <div><b>43</b><span>App screens</span></div>
-      <div><b>11</b><span>Languages</span></div>
       <div><b>6</b><span>Certificates</span></div>
     </div>
   </div>
@@ -193,7 +191,7 @@
       <article class="pf-card pf-reveal">
         <div class="pf-ico">◧</div>
         <h3>Android apps in Kotlin</h3>
-        <p>Real screens, real state, real navigation. Pausely has 43 screens and 9 chapters, all built by hand in Jetpack Compose.</p>
+        <p>Real screens, real state, real navigation. Pausely is built by hand in Jetpack Compose, with a calm design system and offline-first storage.</p>
       </article>
       <article class="pf-card pf-reveal">
         <div class="pf-ico">◇</div>
@@ -221,9 +219,9 @@
         <h3 style="font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;margin-top:10px"><a href="https://github.com/abdullahalshar632-commits/pausely" target="_blank" rel="noopener">Pausely ↗</a></h3>
         <p style="color:var(--muted);margin-top:12px">A digital wellbeing app for Android. It shows your screen time, runs focus sessions with a clear end, and gives you one number for the day instead of a wall of charts.</p>
         <div class="pf-facts">
-          <div><b>43</b><span>Screens</span></div>
-          <div><b>11</b><span>Languages</span></div>
           <div><b>9</b><span>Chapters</span></div>
+          <div><b>Kotlin</b><span>Jetpack Compose</span></div>
+          <div><b>Offline</b><span>On-device data</span></div>
         </div>
         <div>
           <span class="pf-tag">Kotlin</span><span class="pf-tag">Jetpack Compose</span><span class="pf-tag">Room</span><span class="pf-tag">Coroutines</span>
@@ -369,7 +367,7 @@
 <footer class="pf-wrap">
   <div class="pf-foot">
     <span>© 2026 Abdullah Alshaer. Built by hand.</span>
-    <span>Cairo, Egypt</span>
+    <span>Zagazig, Egypt</span>
   </div>
 </footer>
 
